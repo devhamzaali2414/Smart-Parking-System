@@ -1,0 +1,71 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<UseWPF>true</UseWPF>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<LangVersion>latest</LangVersion>
+		<!-- Optional: enable single-file publish, etc. -->
+	</PropertyGroup>
+	<ItemGroup>
+	  <None Remove="Images\bicycle_blue.png" />
+	  <None Remove="Images\bicycle_red.png" />
+	  <None Remove="Images\bus_black.png" />
+	  <None Remove="Images\bus_blue.png" />
+	  <None Remove="Images\bus_yellow.png" />
+	  <None Remove="Images\car_blue.png" />
+	  <None Remove="Images\car_pink.png" />
+	  <None Remove="Images\car_red.png" />
+	  <None Remove="Images\car_white.png" />
+	  <None Remove="Images\car_yellow.png" />
+	  <None Remove="Images\motorbike_orange.png" />
+	  <None Remove="Images\motorbike_red.png" />
+	  <None Remove="Images\scooter_blue.png" />
+	  <None Remove="Images\scooter_yellow.png" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Resource Include="Images\bicycle_blue.png">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </Resource>
+	  <Resource Include="Images\bicycle_red.png">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </Resource>
+	  <Resource Include="Images\bus_black.png">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </Resource>
+	  <Resource Include="Images\bus_blue.png">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </Resource>
+	  <Resource Include="Images\bus_yellow.png">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </Resource>
+	  <Resource Include="Images\car_blue.png">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </Resource>
+	  <Resource Include="Images\car_pink.png">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </Resource>
+	  <Resource Include="Images\car_red.png">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </Resource>
+	  <Resource Include="Images\car_white.png">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </Resource>
+	  <Resource Include="Images\car_yellow.png">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </Resource>
+	  <Resource Include="Images\motorbike_orange.png">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </Resource>
+	  <Resource Include="Images\motorbike_red.png">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </Resource>
+	  <Resource Include="Images\scooter_blue.png">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </Resource>
+	  <Resource Include="Images\scooter_yellow.png">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </Resource>
+	</ItemGroup>
+</Project>
