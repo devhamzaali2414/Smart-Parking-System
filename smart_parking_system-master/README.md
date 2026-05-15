@@ -20,8 +20,6 @@ Course: Artificial Intelligence – Semester Project
 
 Semester: Fall 2025
 
-Group Size: 2 Students
-
 Repository Type: Public Git Repository
 
 AI Techniques Used
